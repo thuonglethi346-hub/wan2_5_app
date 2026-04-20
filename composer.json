@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/wan2_5_app",
+  "description": "Metadata package for https://www.wan2-5.app.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.wan2-5.app",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\": "php/src/"
+    }
+  },
+  "keywords": [
+    "wan2_5_app"
+  ]
+}
